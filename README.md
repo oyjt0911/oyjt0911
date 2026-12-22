@@ -1,16 +1,23 @@
-## Hi there 👋
+# 你好，我是小欧 👋
 
-<!--
-**oyjt0911/oyjt0911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页。
 
-Here are some ideas to get you started:
+我在这里记录自己的学习过程、小工具和练习项目，也会慢慢把一些想法做成可运行的作品。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 正在做的事
+
+- 学习基础开发与版本管理
+- 整理和完善自己的第一个代码仓库
+- 尝试把日常重复操作变成小工具
+
+## 🎮 空闲时
+
+喜欢玩游戏，也会研究游戏操作和各种小技巧。
+
+## 📫 联系我
+
+可以在这个仓库提 Issue，或者通过后续公开的联系方式找到我。
+
+---
+
+感谢来访，祝你今天顺利、少 bug、多提交 ✨
